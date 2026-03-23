@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Previewer</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Portfolio Previewer</h1>
+            <p>Design your unique professional identity.</p>
+        </header>
+        
+        <main>
+            <form method="POST" class="form-card">
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="job">Occupation</label>
+                    <input type="text" id="job" name="job" placeholder="Software Architect" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="bio">Custom Bio (Template Tags Supported)</label>
+                    <textarea id="bio" name="bio" rows="4" placeholder="Craft your story here..."></textarea>
+                    <small>For security, dots (.) and underscores (_) are not allowed in tags.</small>
+                </div>
+                
+                <button type="submit" class="btn">Generate Preview</button>
+            </form>
+            
+            
+            <div class="error-msg">
+                <p>Template Rendering Error: Check your tags.</p>
+            </div>
+            
+            
+            
+        </main>
+    </div>
+</body>
+</html>
